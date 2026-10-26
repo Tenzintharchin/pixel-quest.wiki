@@ -1,5 +1,6 @@
 - Pijltjestoetsen: bewegen.
 - Spatiebalk: springen.
 - E: een item oppakken.
-- Enter: een missie starten.
-Voeg een link toe naar [Home](url) en [Game Concept](url)
+- Enter: een missie starten.  
+
+[Home](url) [Game Concept](url)
